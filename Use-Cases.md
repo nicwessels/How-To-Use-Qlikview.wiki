@@ -1,6 +1,6 @@
 ![](https://github.com/nicwessels/How-To-Use-Qlikview/blob/master/Images/Use%20Case.png?raw=true)
 
-****Use Case: Open and Start Qlikview App
+**Use Case: Open and Start Qlikview App**
 ID: 
 UC1
 Actor: 
@@ -13,7 +13,7 @@ Flow of Events:
 Post Conditions:
 User can now select a learning category or watch the Qlikview Product Tour
 
-****Use Case: Watch Qlikview Product Tour
+**Use Case: Watch Qlikview Product Tour**
 ID: 
 UC2
 Actor: 
@@ -26,7 +26,7 @@ Flow of Events:
 Post Conditions:
 User remains on the Home Screen of the App
 
-****Use Case: Select learning Category or Start program from beginning
+**Use Case: Select learning Category or Start program from beginning**
 ID: 
 UC3
 Actor: 
@@ -39,7 +39,7 @@ Flow of Events:
 Post Conditions:
 User is taken to the beginning start of the learning program or their selected learning category.
 
-****Use Case: Learn Qlikview Objects
+**Use Case: Learn Qlikview Objects**
 ID: 
 UC4
 Actor: 
@@ -51,7 +51,7 @@ Flow of Events:
 Post Conditions:
 User is taken to the second learning category “Basic Selection”
 
-****Use Case: Learn Basic Selection
+**Use Case: Learn Basic Selection**
 ID: 
 UC5
 Actor: 
@@ -65,7 +65,7 @@ Flow of Events:
 Post Conditions:
 User is taken to the third learning category “Qlikview Charts”
 
-****Use Case: Learn How to Use Charts
+**Use Case: Learn How to Use Charts**
 ID: 
 UC6
 Actor: 
@@ -79,7 +79,7 @@ Flow of Events:
 Post Conditions:
 User is taken to the 4th learning category “Qlikview Dates”
 
-****Use Case: Learn How to Select Dates
+**Use Case: Learn How to Select Dates**
 ID: 
 UC7
 Actor: 
@@ -93,7 +93,7 @@ Flow of Events:
 Post Conditions:
 User is taken to the 5th  and  final learning category “Learn How to Collaborate”
 
-****Use Case: Learn How to Collaborate
+**Use Case: Learn How to Collaborate**
 ID: 
 UC8
 Actor: 
@@ -107,7 +107,7 @@ Flow of Events:
 Post Conditions:
 User is taken is congratulated in completing Training app and taken back to the Home screen
 
-****Use Case: Verify Selection
+**Use Case: Verify Selection**
 ID: 
 UC9
 Actor: 
