@@ -6,7 +6,8 @@ UC1
 Actor: 
 User
 Preconditions: 
-Qlikview Version 10 or higher has been installed on the user’s computer or accesses the app online through a Qlikview Access Point
+Qlikview Version 10 or higher has been installed on the user’s computer or accesses the app online through
+Qlikview Access Point
 Flow of Events: 
 1.	User double click on the “How To Use Qlikview” Application
 2.	User is welcomed with the home screen of the app. 
