@@ -8,7 +8,7 @@ When the application is opened on your local machine or via an AccessPoint it op
 <br>Priority: 
 High
 <br>Pass: 
-<text color="green">When app opened the user is welcomed on the Home Page</text>
+<text color='green'>When app opened the user is welcomed on the Home Page</text>
 <br>Fail:
 When app opened the user lands on any screen but the Home Page
 
