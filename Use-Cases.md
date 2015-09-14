@@ -31,6 +31,8 @@ Opened “How To Use Qlikview” Application and is on Home screen
 <br>Post Conditions:
 User remains on the Home Screen of the App
 
+***
+
 **Use Case: Select learning Category or Start program from beginning**
 <br>ID: 
 UC3
@@ -44,6 +46,8 @@ Opened “How To Use Qlikview” Application and is on Home screen
 <br>Post Conditions:
 User is taken to the beginning start of the learning program or their selected learning category.
 
+***
+
 **Use Case: Learn Qlikview Objects**
 <br>ID: 
 UC4
@@ -55,6 +59,8 @@ Opened “How To Use Qlikview” Application, select 1st learning category or st
 <br>1.	Go through the various screens and familiarise yourself with common Qlikview Objects till complete.
 <br>Post Conditions:
 User is taken to the second learning category “Basic Selection”
+
+***
 
 **Use Case: Learn Basic Selection**
 <br>ID: 
@@ -70,6 +76,8 @@ Opened “How To Use Qlikview” Application, select 2nd learning category or ha
 <br>Post Conditions:
 User is taken to the third learning category “Qlikview Charts”
 
+***
+
 **Use Case: Learn How to Use Charts**
 <br>ID: 
 UC6
@@ -83,6 +91,8 @@ Opened “How To Use Qlikview” Application, select 3rd learning category or ha
 <br>3.	Go through each screen till completing the Charts learning category.
 <br>Post Conditions:
 User is taken to the 4th learning category “Qlikview Dates”
+
+***
 
 **Use Case: Learn How to Select Dates**
 <br>ID: 
@@ -98,6 +108,8 @@ Opened “How To Use Qlikview” Application, select 4th learning category or ha
 <br>Post Conditions:
 User is taken to the 5th  and  final learning category “Learn How to Collaborate”
 
+***
+
 **Use Case: Learn How to Collaborate**
 <br>ID: 
 UC8
@@ -112,6 +124,8 @@ Opened “How To Use Qlikview” Application, select 5th learning category or ha
 <br>Post Conditions:
 User is taken is congratulated in completing Training app and taken back to the Home screen
 
+***
+
 **Use Case: Verify Selection**
 <br>ID: 
 UC9
@@ -125,4 +139,6 @@ Opened “How To Use Qlikview” Application, and is on any one of the learning 
 <br>3.	If the user has made the correct selection the “Next” button will become visible.
 <br>Post Conditions:
 The “Next” button will become visible and the user can proceed to the next step.
+
+***
 
