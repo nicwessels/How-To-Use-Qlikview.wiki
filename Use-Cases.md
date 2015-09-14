@@ -1,18 +1,18 @@
 ![](https://github.com/nicwessels/How-To-Use-Qlikview/blob/master/Images/Use%20Case.png?raw=true)
 
 **Use Case: Open and Start Qlikview App**
-ID: 
-UC1
-Actor: 
-User
-Preconditions: 
-Qlikview Version 10 or higher has been installed on the user’s computer or accesses the app online through
-Qlikview Access Point
-Flow of Events: 
-1.	User double click on the “How To Use Qlikview” Application
-2.	User is welcomed with the home screen of the app. 
-Post Conditions:
-User can now select a learning category or watch the Qlikview Product Tour
+<br>ID: 
+<br>UC1
+<br>Actor: 
+<br>User
+<br>Preconditions: 
+<br>Qlikview Version 10 or higher has been installed on the user’s computer or accesses the app online through
+<br>Qlikview Access Point
+<br>Flow of Events: 
+<br>1.	User double click on the “How To Use Qlikview” Application
+<br>2.	User is welcomed with the home screen of the app. 
+<br>Post Conditions:
+<br>User can now select a learning category or watch the Qlikview Product Tour
 
 **Use Case: Watch Qlikview Product Tour**
 ID: 
